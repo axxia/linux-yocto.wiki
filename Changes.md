@@ -1,0 +1,47 @@
+# Axxia Linux Changes
+
+# Linux 4.19, Axxia 1.9 Changes
+
+* This is the first publically available tag.
+* Revert some checkpatch.pl changes to the MTC legacy/compatibility
+  header file, include/linux/lsi_mtc_ioctl.h.
+
+# The following are only available in the private repository.
+
+# Linux 4.19, Axxia 1.8 Changes
+
+* Code cleanup (static analysis and checkpatch).
+
+# Linux 4.19, Axxia 1.7 Changes
+
+* EDAC updates for polling mode.
+* Fix memory allocation issue in axxia-oem.
+* Rebase from 4.19.26 to 4.19.30.
+
+# Linux 4.19, Axxia 1.6 Changes
+
+* Rebase from 4.19.24 to 4.19.26.
+
+# Linux 4.19, Axxia 1.5 Changes
+
+* EDAC fix for interrupt storm issue from the SMEM controller.
+
+# Linux 4.19, Axxia 1.4 Changes
+
+* Enable networking on 5500.
+
+# Linux 4.19, Axxia 1.3 Changes
+
+* Patches have been accepted by Yocto, and this is a rebase of
+  standard/axxia/base with the Axxia default configurations.
+
+# Linux 4.19, Axxia 1.2 Changes
+
+* Change all LSI references to INTEL Axxia.
+* Rebase to 4.19.22 Yocto tag.
+
+# Linux 4.19, Axxia 1.1 Changes
+
+* First port. All changes from the Axxia 1.18 release of Linux 4.9
+  and additional changes required to build and boot Linux 4.19.
+  Supports 5500, 5600, and 6700.

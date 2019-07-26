@@ -1,5 +1,25 @@
 # Axxia Linux Changes
 
+# Linux 4.19, Axxia 1.13 Changes
+
+* Restore the TRNG test parameter name.
+
+# Linux 4.19, Axxia 1.12 Changes
+
+* Update the Kconfig for EDAC.
+* Update the Axxia 6700 Configurations.
+
+# Linux 4.19, Axxia 1.11 Changes
+
+* Fix an error in SRIO/rapidio initialization that cause all
+  SRIO/rapidio tests to fail.
+
+# Linux 4.19, Axxia 1.10 Changes
+
+* Fix a memory allocation bug that caused the following.
+  * Linux crash after running the hardware memory test.
+  * Some perf tests failed.
+
 # Linux 4.19, Axxia 1.9 Changes
 
 * This is the first publically available tag.

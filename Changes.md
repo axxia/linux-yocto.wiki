@@ -1,5 +1,29 @@
 # Axxia Linux Changes
 
+# Linux 4.19, Axxia 1.16 Changes
+
+* Revert the commit that enabled PCIe AER on 5600.  It is not needed,
+  and causes warnings.
+* Update the MTU size handling for 5500, 5600, and 6700.
+* Clean up warnings.
+* Instead of using the Yocto Preempt-RT branch
+  (v4.19/standard/preempt-rt/base), use v4.19/standard/base and the
+  latest Preempt-RT patches -- save as
+  next/v4.19/standard/preempt-rt/base.
+
+# Linux 4.19, Axxia 1.15 Changes
+
+* Rebase from 4.19.30 to 4.19.72.
+
+# Linux 4.19, Axxia 1.14 Changes
+
+* Enable PCIe AER for 5600.
+* Warning and bug fixes.
+  * Variable type error in the i2c driver.
+  * Updated device tree for arch_timer in 5600.
+  * Fixed "scheduling while atomic" but in the NCR driver.
+  * Update SKB allocation handling in the femac and nemac drivers.
+
 # Linux 4.19, Axxia 1.13 Changes
 
 * Restore the TRNG test parameter name.

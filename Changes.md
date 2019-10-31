@@ -1,5 +1,24 @@
 # Axxia Linux Changes
 
+# Linux 4.19, Axxia 1.18 Changes
+
+* Revert the fix for compile warnings related to DWC3, USB.
+* Fix a number of problems in the axxia-oem driver.
+  * Use the new ARM SMC call interface.
+  * Fix the use of kstrtoul().
+* Update OEM handling.  This adds a work-around for CCN register
+  access when using older versions of U-Boot.
+
+# Linux 4.19, Axxia 1.17 Changes
+
+* Add support for CCN perf counters -- 5600 and 6700.
+* Make the DDR retention reboot state dynamic.  Previously, this was a
+  compile time option.  If U-Boot does not indicate the state in the
+  device tree, the compile time choice will still be used.
+* Support DMA in the SPI and UART drivers -- 5500, 5600, and 6700.
+* In Linux 4, DWC3 expects 3 clocks to be defined.  The device tree
+  has been updated to define all three clocks.
+
 # Linux 4.19, Axxia 1.16 Changes
 
 * Revert the commit that enabled PCIe AER on 5600.  It is not needed,

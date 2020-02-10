@@ -1,5 +1,24 @@
 # Axxia Linux Changes
 
+# Linux 4.19, Axxia 1.22 Changes
+
+* Rebase to 4.19.87.
+
+# Linux 4.19, Axxia 1.21 Changes
+
+* Fix static analysis warnings.
+
+# Linux 4.19, Axxia 1.20 Changes
+
+* Handle SPI DMA correctly for Axxia.
+
+# Linux 4.19, Axxia 1.19 Changes
+
+* Update the USB driver to use the new Linux API.
+* Update the I2C Driver
+  * Add a lock around i2c transfers.
+  * Allow transfers to be interrupted.
+
 # Linux 4.19, Axxia 1.18 Changes
 
 * Revert the fix for compile warnings related to DWC3, USB.

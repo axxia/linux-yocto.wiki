@@ -68,6 +68,12 @@ axxia_gen2_1.14/axxia_gen2_rt_1.14, use
     v4.19/standard/axxia-dev/base_axxia_gen2_1.14
     v4.19/standard/preempt-rt/axxia-dev/base_axxia_gen2_rt_1.14
 
+For releases after axxia_gen2_1.14/axxia_gen2_rt_1.14 through
+axxia_gen2_1.21/axxia_gen2_rt_1.21, use
+
+    v4.19/standard/axxia-dev/base_axxia_gen2_1.21
+    v4.19/standard/preempt-rt/axxia-dev/base_axxia_gen2_rt_1.21
+
 After that, use (for the most part -- see below)
 
       v4.19/standard/axxia-dev/base

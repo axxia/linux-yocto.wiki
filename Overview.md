@@ -74,10 +74,13 @@ axxia_gen2_1.21/axxia_gen2_rt_1.21, use
     v4.19/standard/axxia-dev/base_axxia_gen2_1.21
     v4.19/standard/preempt-rt/axxia-dev/base_axxia_gen2_rt_1.21
 
+For releases after axxia_gen2_1.21/axxia_gen2_rt_1.21 through
+axxia_gen2_1.25/axxia_gen2_rt_1.25, use
+
+    v4.19/standard/axxia-dev/base_axxia_gen2_1.25
+    v4.19/standard/preempt-rt/axxia-dev/base_axxia_gen2_rt_1.25
+
 After that, use (for the most part -- see below)
 
       v4.19/standard/axxia-dev/base
       v4.19/standard/preempt-rt/axxia-dev/base
-
-** axxia_gen2_rt_1.16 is based on next/v4.19/standard/preempt-rt/base,
-   which is v4.19/standard/base and the rt25 Preempt-RT patch.

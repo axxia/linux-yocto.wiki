@@ -1,5 +1,42 @@
 # Axxia Linux Changes
 
+# Linux 4.19, Axxia 1.32 Changes
+
+* Cleanup from static code analysis/review.
+
+# Linux 4.19, Axxia 1.31 Changes
+
+* Add A15 perf events.
+
+# Linux 4.19, Axxia 1.28 through Axxia 1.30 Changes
+
+* Update from 4.19.131 to 4.19.152
+
+# Linux 4.19, Axxia 1.27 Changes
+
+# Linux 4.19, Axxia 1.26 Changes
+
+* Update from 4.19.87 to 4.19.131
+
+# Linux 4.19, Axxia 1.25 Changes
+
+* Enable XFS file system support.
+* EDAC updates.
+    * SMC driver updates.
+    * Register L3 interrupts.
+* Add a driver for ARM CCN interrupts.
+* Support 32 bit PCI endpoints.
+* Update the femac driver to use the standard MDIO interface.
+* Add ethtool stats handling to the nemac driver.
+
+# Linux 4.19, Axxia 1.24 Changes
+
+* Add a spinlock to the MDIO access functions for 5600 and 6700.
+
+# Linux 4.19, Axxia 1.23 Changes
+
+* Increase the I2C transaction timeout from 250 ms to 500 ms.
+
 # Linux 4.19, Axxia 1.22 Changes
 
 * Rebase to 4.19.87.

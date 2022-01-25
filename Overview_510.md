@@ -35,7 +35,22 @@ The original branch is saved in case commit history etc. is needed.
 Here are the changes and the names of the saved branches.  Note that
 the early branches are not available in the public repository.
 
-Use
+For releases through axxia_gen2_510_[rt_]1.6 use
+
+    v5.10/standard/axxia-dev/base-1.6
+    v5.10/standard/preempt-rt/axxia-dev/base-1.6
+
+For releases after axxia_gen2_510_[rt_]1.6 through axxia_gen2_510_[rt_]1.15 use
+
+    v5.10/standard/axxia-dev/base-1.15
+    v5.10/standard/preempt-rt/axxia-dev/base-1.15
+
+For releases after axxia_gen2_510_[rt_]1.15 through axxia_gen2_510_[rt_]1.18 use
+
+    v5.10/standard/axxia-dev/base-1.18
+    v5.10/standard/preempt-rt/axxia-dev/base-1.18
+
+After that, use
 
       v5.10/standard/axxia-dev/base
       v5.10/standard/preempt-rt/axxia-dev/base

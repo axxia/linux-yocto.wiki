@@ -29,19 +29,19 @@ $ git tag | grep axxia
 To create the branch.
 
 ```text
-$ git checkout -b build_branch $TAG
+$ git checkout -b build\_branch $TAG
 ```
 
 ## Configure and Build
 
-* For 5500, use arch/arm/configs/axxia_5500_defconfig.
-* For 5600, use arch/arm64/configs/axxia_x9_defconfig.
-* For Lionfish, use arch/arm64/configs/axxia_xlf_defconfig.
+* For 5500, use arch/arm/configs/axxia\_5500\_defconfig.
+* For 5600, use arch/arm64/configs/axxia\_x9\_defconfig.
+* For Lionfish, use arch/arm64/configs/axxia\_xlf\_defconfig.
 
-For builds on the */preempt-rt/* branches, add _rt_ before defconfig.
+For builds on the */preempt-rt/* branches, add \_rt\_ before defconfig.
 
 To configure Linux use just the config name, for example
-axxia_x9_defconfig, as a make target.  Don't include the path
+axxia\_x9\_defconfig, as a make target.  Don't include the path
 (arch/arm64/configs).
 
 ```text
@@ -54,7 +54,7 @@ adding an integre argument to -j, for example, "make -j8".
 
 To add a version string, include LOCALVERSION=<string> when
 building. Use the output of "`git describe --dirty | sed -e
-'s/axxia_linux_preempt\-rt_//' | sed -e 's/axxia_linux_//'`" to match
+'s/axxia_linux_preempt\-rt_//' | sed -e 's/axxia\_linux\_//'`" to match
 the Intel builds.
 
 ## Create a Bootable Image
@@ -84,7 +84,7 @@ created during the Linux build process.
 ### Create a Compressed Binary Version of Linux from vmlinux
 
 ```text
-$ ${CROSS_COMPILE}objcopy -O binary -R .note -R .comment -S vmlinux vmlinux.bin
+$ ${CROSS\_COMPILE}objcopy -O binary -R .note -R .comment -S vmlinux vmlinux.bin
 $ gzip -f -9 vmlinux.bin
 ```
 ### A Flattened Device Tree
@@ -186,7 +186,7 @@ ls arch/arm/boot/dts/ax*dtb
 		fdt {
 			description = "Flattened Device Tree blob";
 			data = /incbin/("DEVICETREE");
-			type = "flat_dt";
+			type = "flat\_dt";
 			arch = "ARCH";
 			compression = "none";
 			hash1 {
@@ -254,7 +254,7 @@ gzip -f -9.
 		fdt {
 			description = "Flattened Device Tree blob";
 			data = /incbin/("DEVICETREE");
-			type = "flat_dt";
+			type = "flat\_dt";
 			arch = "ARCH";
 			compression = "none";
 			hash1 {
